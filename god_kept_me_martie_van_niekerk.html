@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>God Kept Me | Martie van Niekerk — Christian Devotional Journal</title>
+  <meta name="description" content="God Kept Me: A 30-Day Journey from Brokenness to Becoming by Martie van Niekerk. A Christian devotional journal for women seeking healing, hope, and restoration through Jesus Christ. R180 per book." />
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: {
+              950: '#140F0C',
+              900: '#1A1410',
+              800: '#231B16',
+              700: '#2F241D',
+              600: '#423329',
+            },
+            ivory: {
+              50: '#FDFBF8',
+              100: '#FAF7F2',
+              200: '#F2EBE1',
+              300: '#E6DAC9',
+            },
+            gold: {
+              300: '#EED68A',
+              400: '#E0C15A',
+              500: '#D4AF37',
+              600: '#C59B27',
+              700: '#9E7B1B',
+            },
+            lavender: {
+              soft: '#EBE6F2',
+              muted: '#9A8BAE',
+            },
+            sage: {
+              soft: '#E7ECE7',
+              muted: '#6F8272',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            display: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 40px -10px rgba(212, 175, 55, 0.25)',
+            'book': '0 25px 50px -12px rgba(0, 0, 0, 0.65), 0 0 30px rgba(212, 175, 55, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom subtle animations and utilities */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #EED68A 0%, #D4AF37 50%, #C59B27 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #D4AF37 0%, #C59B27 100%);
+    }
+
+    .hero-radial {
+      background: radial-gradient(circle at 75% 35%, rgba(212, 175, 55, 0.14) 0%, rgba(26, 20, 16, 0) 55%),
+                  radial-gradient(circle at 15% 80%, rgba(154, 139, 174, 0.08) 0%, rgba(26, 20, 16, 0) 50%);
+    }
+
+    .divider-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .divider-ornament::before,
+    .divider-ornament::after {
+      content: "";
+      height: 1px;
+      width: 60px;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    }
+
+    /* Hide scrollbar cleanly on mobile horizontal scrollers if any */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Card flip transition */
+    .declaration-card-inner {
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    .fade-swap {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  </style>
+</head>
+
+<body class="bg-espresso-900 text-ivory-100 font-sans antialiased selection:bg-gold-500 selection:text-espresso-950 overflow-x-hidden">
+
+  <!-- ======================= STICKY NAVIGATION ======================= -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-espresso-950/90 backdrop-blur-md border-b border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 group">
+          <span class="w-8 h-8 rounded-full border border-gold-500/60 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-espresso-950 transition-colors">
+            <!-- Minimalist Cross SVG -->
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 3v18M6 9h12" />
+            </svg>
+          </span>
+          <div class="leading-tight">
+            <span class="block font-serif text-lg sm:text-xl font-bold tracking-wide text-ivory-50">God Kept Me</span>
+            <span class="block text-[10px] uppercase tracking-[0.2em] text-gold-400">Martie van Niekerk</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ivory-200">
+          <a href="#about" class="hover:text-gold-400 transition-colors">About</a>
+          <a href="#journey" class="hover:text-gold-400 transition-colors">30-Day Journey</a>
+          <a href="#sneak-peek" class="hover:text-gold-400 transition-colors">Sneak Peek</a>
+          <a href="#author" class="hover:text-gold-400 transition-colors">The Author</a>
+          <a href="#order" class="ml-2 px-5 py-2.5 rounded-full gold-gradient-bg text-espresso-950 font-semibold shadow-md hover:shadow-gold-glow hover:brightness-105 transition-all">
+            Order • R180
+          </a>
+        </nav>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden p-2.5 rounded-xl text-ivory-100 hover:bg-espresso-800 border border-gold-500/20 focus:outline-none">
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-espresso-950 border-t border-gold-500/15 px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-ivory-100 hover:bg-espresso-800 hover:text-gold-400 transition-colors">About the Book</a>
+      <a href="#journey" class="mobile-link block px-4 py-3 rounded-xl text-ivory-100 hover:bg-espresso-800 hover:text-gold-400 transition-colors">Inside the 30-Day Journey</a>
+      <a href="#sneak-peek" class="mobile-link block px-4 py-3 rounded-xl text-ivory-100 hover:bg-espresso-800 hover:text-gold-400 transition-colors">Read Day 1 Sneak Peek</a>
+      <a href="#author" class="mobile-link block px-4 py-3 rounded-xl text-ivory-100 hover:bg-espresso-800 hover:text-gold-400 transition-colors">Meet Martie van Niekerk</a>
+      <a href="#order" class="mobile-link block mt-3 text-center px-5 py-3.5 rounded-full gold-gradient-bg text-espresso-950 font-bold">Order Your Copy — R180</a>
+    </div>
+  </header>
+
+  <!-- ======================= HERO SECTION ======================= -->
+  <section id="top" class="relative pt-24 pb-16 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 hero-radial overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Hero Copy -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-espresso-800/90 border border-gold-500/35 text-gold-300 text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+            Now Available to Order &bull; <strong class="text-ivory-50">R180 per book</strong>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-ivory-50 leading-[1.08]">
+            GOD <span class="gold-gradient-text">KEPT ME</span>
+          </h1>
+
+          <p class="mt-4 font-display italic text-2xl sm:text-3xl lg:text-4xl text-gold-300/95">
+            A 30-Day Journey from Brokenness to Becoming
+          </p>
+
+          <p class="mt-6 text-base sm:text-lg text-ivory-200/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Through every storm, every battle, and every season I thought would break me —
+            a Christian devotional journal for women seeking <span class="text-ivory-50 font-medium">healing, hope, and restoration</span> through Jesus Christ.
+          </p>
+
+          <!-- CTAs -->
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a
+              href="https://wa.me/27737694676?text=Hi%20Martie%2C%20I%20would%20like%20to%20order%20a%20private%20copy%20of%20your%20book%20'God%20Kept%20Me'%20(R180)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full gold-gradient-bg text-espresso-950 font-bold text-base shadow-lg hover:shadow-gold-glow hover:scale-[1.02] transition-all"
+            >
+              <!-- WhatsApp Icon -->
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.37a9.88 9.88 0 0 1-1.51-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.91-9.9 9.91Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              Order via WhatsApp (R180)
+            </a>
+            <a href="#sneak-peek" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full border border-gold-500/50 text-ivory-50 font-medium hover:bg-gold-500/10 transition-colors">
+              Read a Sneak Peek
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Store Badges -->
+          <div class="mt-9 pt-7 border-t border-gold-500/15 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs text-ivory-200/80">
+            <span class="uppercase tracking-widest text-gold-400/90 font-semibold mr-1">Also Available On:</span>
+            <a href="#order" class="px-3.5 py-1.5 rounded-lg bg-espresso-800 border border-ivory-100/10 hover:border-gold-400/50 transition-colors font-medium text-ivory-100">Amazon</a>
+            <a href="#order" class="px-3.5 py-1.5 rounded-lg bg-espresso-800 border border-ivory-100/10 hover:border-gold-400/50 transition-colors font-medium text-ivory-100">Kindle</a>
+            <a href="#order" class="px-3.5 py-1.5 rounded-lg bg-espresso-800 border border-ivory-100/10 hover:border-gold-400/50 transition-colors font-medium text-ivory-100">Beacon Store</a>
+          </div>
+        </div>
+
+        <!-- Hero Book Cover / Promo Poster -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm sm:max-w-md group">
+            <!-- Soft ambient halo behind book -->
+            <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-gold-600/30 via-transparent to-lavender-muted/20 blur-2xl opacity-75 group-hover:opacity-100 transition-opacity"></div>
+
+            <!-- Book Poster Frame (Exact Filename: FB_IMG_1797534635012.jpg) -->
+            <div class="relative rounded-2xl overflow-hidden border border-gold-500/40 shadow-book bg-espresso-800">
+              <img
+                src="FB_IMG_1797534635012.jpg"
+                alt="God Kept Me — A 30-Day Journey from Brokenness to Becoming by Martie van Niekerk"
+                class="w-full h-auto object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/600x900/231B16/D4AF37?text=GOD+KEPT+ME%0A%0ABy+Martie+van+Niekerk%0A%0A%5BFB_IMG_1797534635012.jpg%5D';"
+              />
+            </div>
+
+            <!-- Subtle caption badge -->
+            <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 px-5 py-2 rounded-full bg-espresso-950 border border-gold-500/50 shadow-xl whitespace-nowrap">
+              <p class="text-xs font-semibold text-gold-300 tracking-wide">Private Signed Copy &bull; R180</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT THE BOOK / WELCOME HOME ======================= -->
+  <section id="about" class="bg-ivory-100 text-espresso-900 py-20 sm:py-24 lg:py-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-700">Welcome Home</span>
+        <h2 class="mt-3 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso-900">
+          More Than a Devotional. <span class="italic text-gold-700">An Invitation to Heal.</span>
+        </h2>
+        <div class="divider-ornament my-6">
+          <svg class="w-4 h-4 text-gold-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <p class="text-base sm:text-lg text-espresso-700 leading-relaxed">
+          What do you do when life leaves you feeling broken, rejected, abandoned, or forgotten?
+          In <strong>God Kept Me</strong>, Martie van Niekerk shares a deeply personal journey of pain, perseverance, healing, and faith.
+          Through thirty powerful devotional readings, heartfelt prayers, Scripture-based declarations, and guided reflections,
+          readers will discover how God's faithfulness can sustain them through life's darkest seasons.
+        </p>
+        <p class="mt-4 text-base text-espresso-600 leading-relaxed">
+          Whether you have experienced rejection, abuse, church hurt, divorce, trauma, loss, or disappointment,
+          this journal offers encouragement, hope, and practical steps toward healing.
+        </p>
+      </div>
+
+      <!-- Highlighted Scripture Quote -->
+      <div class="mt-14 max-w-4xl mx-auto rounded-3xl bg-espresso-900 text-ivory-100 p-8 sm:p-12 text-center relative overflow-hidden shadow-xl border border-gold-500/30">
+        <div class="absolute top-0 left-0 w-full h-1 gold-gradient-bg"></div>
+        <p class="font-display italic text-2xl sm:text-3xl lg:text-[2rem] leading-snug text-ivory-50">
+          &ldquo;For I know the plans I have for you, declares the Lord. Plans to prosper you and not to harm you. Plans to give you hope and a future.&rdquo;
+        </p>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-[0.2em] text-gold-400">
+          — Jeremiah 29:11
+        </p>
+      </div>
+
+      <!-- Key Features Grid (8 Daily Journal Elements) -->
+      <div class="mt-16">
+        <h3 class="text-center font-serif text-2xl sm:text-3xl font-bold text-espresso-900 mb-3">
+          What You&rsquo;ll Find Inside Every Day
+        </h3>
+        <p class="text-center text-sm sm:text-base text-espresso-600 mb-10 max-w-xl mx-auto">
+          Each of the 30 days is thoughtfully structured to guide your heart gently into Scripture, reflection, and prayer.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Feature Cards -->
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-lavender-soft text-espresso-900 flex items-center justify-center font-bold mb-4">01</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Key Scripture</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">A biblical foundation anchoring each day&rsquo;s healing theme.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-sage-soft text-espresso-900 flex items-center justify-center font-bold mb-4">02</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">My Reflection</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">Honest, personal insights from Martie&rsquo;s own journey of restoration.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-gold-300/30 text-espresso-900 flex items-center justify-center font-bold mb-4">03</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Reflection Questions</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">Guided prompts to help process thoughts, wounds, and emotions safely.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-lavender-soft text-espresso-900 flex items-center justify-center font-bold mb-4">04</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Heartfelt Prayer</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">A gentle prayer to guide your honest conversation with God.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-sage-soft text-espresso-900 flex items-center justify-center font-bold mb-4">05</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Personal Declaration</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">Scripture-based truths to speak out loud over your life and future.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-gold-300/30 text-espresso-900 flex items-center justify-center font-bold mb-4">06</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Gratitude Journal</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">A dedicated space to record God&rsquo;s daily blessings and faithfulness.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-lavender-soft text-espresso-900 flex items-center justify-center font-bold mb-4">07</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Daily Planner</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">A simple space to identify your focus and priority for the day.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm hover:border-gold-500/60 transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-sage-soft text-espresso-900 flex items-center justify-center font-bold mb-4">08</div>
+            <h4 class="font-serif text-lg font-bold text-espresso-900">Evening Reflection</h4>
+            <p class="mt-1.5 text-sm text-espresso-600">Pause at day&rsquo;s end to reflect on what God revealed to your heart.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================= INSIDE THE 30-DAY JOURNEY (INTERACTIVE TABS) ======================= -->
+  <section id="journey" class="bg-espresso-800 py-20 sm:py-24 lg:py-28 border-y border-gold-500/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-400">Table of Contents</span>
+        <h2 class="mt-3 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ivory-50">
+          Inside the 30-Day Journey
+        </h2>
+        <p class="mt-4 text-ivory-200/80 text-sm sm:text-base">
+          Explore the three transformative parts of the journal plus bonus healing resources designed to walk with you step by step.
+        </p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10" role="tablist">
+        <button data-tab="part1" class="journey-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-gold-500 text-espresso-950 shadow-md">
+          Part 1: Broken Pieces
+        </button>
+        <button data-tab="part2" class="journey-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-espresso-900 text-ivory-200 border border-gold-500/30 hover:border-gold-400">
+          Part 2: Through the Fire
+        </button>
+        <button data-tab="part3" class="journey-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-espresso-900 text-ivory-200 border border-gold-500/30 hover:border-gold-400">
+          Part 3: BUT GOD
+        </button>
+        <button data-tab="bonus" class="journey-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-espresso-900 text-ivory-200 border border-gold-500/30 hover:border-gold-400">
+          Bonus Resources
+        </button>
+      </div>
+
+      <!-- Tab Panels Container -->
+      <div class="bg-espresso-900 rounded-3xl border border-gold-500/25 p-6 sm:p-10 shadow-xl">
+
+        <!-- Part 1 -->
+        <div id="tab-part1" class="journey-panel">
+          <div class="mb-6 pb-4 border-b border-gold-500/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">Part 1: The Broken Pieces</h3>
+              <p class="text-sm text-ivory-200/75 mt-1">Days 1&ndash;10 &bull; Acknowledging pain, rejection, and finding the spark of hope</p>
+            </div>
+            <span class="text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-espresso-800 text-gold-400 border border-gold-500/25 self-start sm:self-center">Includes Weekly Reflections 1 &amp; 2</span>
+          </div>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm sm:text-base">
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 1</span><span>God Saw Me When No One Else Did</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 2</span><span>Rejection Is Not My Identity</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 3</span><span>The Little Girl Within</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 4</span><span>God&rsquo;s Protection I Could Not See</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 5</span><span>When Prayer Is All You Have</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 6</span><span>A Mother&rsquo;s Heart</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 7</span><span>Surviving Betrayal</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 8</span><span>The Weight Of Carrying Secrets</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 9</span><span>Finding My Identity Again</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-12 shrink-0">DAY 10</span><span>The Beginning of Hope</span></li>
+          </ol>
+        </div>
+
+        <!-- Part 2 -->
+        <div id="tab-part2" class="journey-panel hidden">
+          <div class="mb-6 pb-4 border-b border-gold-500/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">Part 2: Walking Through the Fire</h3>
+              <p class="text-sm text-ivory-200/75 mt-1">Days 11&ndash;20 &bull; Navigating disappointment, church hurt, the wilderness, and learning to trust again</p>
+            </div>
+            <span class="text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-espresso-800 text-gold-400 border border-gold-500/25 self-start sm:self-center">Includes Weekly Reflections 3 &amp; 4</span>
+          </div>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm sm:text-base">
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 11</span><span>Marriage And Disappointment</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 12</span><span>When Trust Is Broken Again And Again</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 13</span><span>When The Church Becomes A Place Of Hurt</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 14</span><span>Angry with God</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 15</span><span>The Wilderness Years</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 16</span><span>The Battle for My Mind</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 17</span><span>When Suicide Seems Like an Escape</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 18</span><span>God Never Let Go</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 19</span><span>The Power of Worship</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 20</span><span>Learning to Trust Again</span></li>
+          </ol>
+        </div>
+
+        <!-- Part 3 -->
+        <div id="tab-part3" class="journey-panel hidden">
+          <div class="mb-6 pb-4 border-b border-gold-500/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">Part 3: BUT GOD</h3>
+              <p class="text-sm text-ivory-200/75 mt-1">Days 21&ndash;30 &bull; Restoration, forgiveness, strength, and turning your story into a testimony</p>
+            </div>
+            <span class="text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-espresso-800 text-gold-400 border border-gold-500/25 self-start sm:self-center">Includes Final Reflection</span>
+          </div>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm sm:text-base">
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 21</span><span>Restoration (Joel 2:25)</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 22</span><span>Surviving the Accident</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 23</span><span>Choosing Forgiveness</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 24</span><span>Letting Go of Resentment</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 25</span><span>Finding My Voice Again</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 26</span><span>My Identity Is In Christ</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 27</span><span>A Woman Of Strength</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 28</span><span>Living as an Overcomer</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 29</span><span>My Story Became My Testimony</span></li>
+            <li class="p-3.5 rounded-xl bg-espresso-800/70 border border-ivory-100/5 flex items-center gap-3"><span class="text-gold-400 font-bold text-xs w-14 shrink-0">DAY 30</span><span class="font-semibold text-gold-300">BUT GOD</span></li>
+          </ol>
+        </div>
+
+        <!-- Bonus Resources -->
+        <div id="tab-bonus" class="journey-panel hidden">
+          <div class="mb-6 pb-4 border-b border-gold-500/15">
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">Bonus Healing Resources</h3>
+            <p class="text-sm text-ivory-200/75 mt-1">Deep-dive sections, guided exercises, declarations, and journal pages to continue your healing journey</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm sm:text-base">
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Bonus 1</span>Healing from Abuse</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Bonus 2</span>Healing from Rejection</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Bonus 3</span>Healing from Church Hurt</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Bonus 4</span>Healing after Divorce</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Bonus 5</span>Healing from Trauma</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15"><span class="text-gold-400 font-semibold block mb-1">Declarations</span>25 Powerful Declarations &amp; Who I Am in Christ</div>
+            <div class="p-4 rounded-xl bg-espresso-800/70 border border-gold-500/15 sm:col-span-2 lg:col-span-3 flex flex-wrap gap-x-6 gap-y-2 text-ivory-200">
+              <span>&bull; Healing Exercise: Giving My Pain to God</span>
+              <span>&bull; Walking in Freedom</span>
+              <span>&bull; Scripture Index</span>
+              <span>&bull; Dedicated Journal Pages</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= INTERACTIVE SNEAK PEEK ======================= -->
+  <section id="sneak-peek" class="bg-ivory-100 text-espresso-900 py-20 sm:py-24 lg:py-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-700">Interactive Sneak Peek</span>
+        <h2 class="mt-3 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso-900">
+          Experience Day 1 Today
+        </h2>
+        <p class="mt-4 text-espresso-600 text-sm sm:text-base">
+          Read a sample of Day 1 below and try the private reflection box, or flip through the 25 Declarations from the book.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Day 1 Preview Card -->
+        <div class="lg:col-span-7 bg-ivory-50 rounded-3xl border border-ivory-300 shadow-lg overflow-hidden">
+          <div class="bg-espresso-900 text-ivory-100 px-6 sm:px-8 py-6 border-b border-gold-500/30">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Day 1 Preview</span>
+            <h3 class="mt-1 font-serif text-2xl sm:text-3xl font-bold">God Saw Me When No One Else Did</h3>
+            <p class="mt-2 font-display italic text-lg text-gold-300">
+              &ldquo;You have searched me, Lord, and You know me.&rdquo; &mdash; Psalm 139:1
+            </p>
+          </div>
+          <div class="p-6 sm:p-8 space-y-4 text-espresso-700 leading-relaxed text-sm sm:text-base">
+            <p>
+              There were many times in my life when I felt invisible. As a little girl, I longed to be loved, accepted, and protected.
+              I wanted someone to notice my pain and tell me that everything would be alright. Instead, I often felt alone.
+            </p>
+            <p>
+              Yet today, as I look back over my life, I realize something profound. <strong>God saw everything.</strong>
+              He saw every tear. He heard every silent cry. He knew every fear that lived in my heart.
+              Even when people failed me, God remained faithful.
+            </p>
+            <p class="italic text-espresso-800 border-l-4 border-gold-500 pl-4 py-1 bg-ivory-200/50 rounded-r-xl">
+              &ldquo;You are not invisible to God. Nothing about your story surprises Him. Nothing about your pain is hidden from Him.&rdquo;
+            </p>
+
+            <!-- Private LocalStorage Journal Box -->
+            <div class="mt-6 pt-6 border-t border-ivory-300">
+              <div class="flex items-center justify-between mb-2">
+                <label for="private-journal" class="font-serif font-bold text-espresso-900 text-base">
+                  Your Private Reflection / Prayer
+                </label>
+                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-sage-soft text-espresso-800">
+                  Saved privately on your device only
+                </span>
+              </div>
+              <textarea
+                id="private-journal"
+                rows="4"
+                placeholder="Write a burden you want to place into God's hands today..."
+                class="w-full rounded-xl border border-ivory-300 bg-white px-4 py-3 text-sm text-espresso-900 placeholder:text-espresso-600/50 focus:outline-none focus:ring-2 focus:ring-gold-500/50 focus:border-gold-500 transition-all"
+              ></textarea>
+              <div class="mt-2.5 flex items-center justify-between">
+                <span id="journal-status" class="text-xs text-sage-muted font-medium"></span>
+                <button id="clear-journal-btn" type="button" class="text-xs text-espresso-600 hover:text-espresso-900 underline">
+                  Clear note
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 25 Powerful Declarations Interactive Flipper -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-espresso-900 text-ivory-100 p-7 sm:p-9 shadow-xl border border-gold-500/35 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-gold-500/10 blur-2xl"></div>
+
+            <div class="flex items-center justify-between mb-6 relative z-10">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">25 Powerful Declarations</span>
+              <span id="decl-counter" class="text-xs font-semibold px-3 py-1 rounded-full bg-espresso-800 border border-gold-500/30 text-gold-300">1 / 25</span>
+            </div>
+
+            <div class="min-h-[190px] flex flex-col items-center justify-center text-center relative z-10">
+              <div id="decl-card" class="declaration-card-inner">
+                <p id="decl-text" class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 leading-snug">
+                  &ldquo;I am a daughter of God.&rdquo;
+                </p>
+                <p id="decl-verse" class="mt-3 text-sm font-medium uppercase tracking-[0.18em] text-gold-400">
+                  John 1:12
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-8 flex items-center justify-between gap-3 relative z-10">
+              <button id="decl-prev" type="button" class="flex-1 py-3 px-4 rounded-xl bg-espresso-800 border border-gold-500/30 text-ivory-100 text-sm font-semibold hover:bg-espresso-700 transition-colors">
+                &larr; Previous
+              </button>
+              <button id="decl-next" type="button" class="flex-1 py-3 px-4 rounded-xl gold-gradient-bg text-espresso-950 text-sm font-bold hover:brightness-105 transition-all">
+                Next &rarr;
+              </button>
+            </div>
+            <p class="mt-4 text-center text-xs text-ivory-200/60">
+              Speak these biblical truths over your life daily.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MEET THE AUTHOR & COMMUNITY GALLERY ======================= -->
+  <section id="author" class="bg-espresso-900 text-ivory-100 py-20 sm:py-24 lg:py-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Author Portrait (FB_IMG_1797534795532.jpg) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm">
+            <div class="absolute -inset-2 rounded-3xl border border-gold-500/40 rotate-2"></div>
+            <div class="relative rounded-3xl overflow-hidden border-2 border-gold-500/60 shadow-2xl bg-espresso-800">
+              <img
+                src="FB_IMG_1797534795532.jpg"
+                alt="Martie van Niekerk — Author of God Kept Me"
+                class="w-full h-auto object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/600x700/231B16/E0C15A?text=Martie+van+Niekerk%0A%0A%5BFB_IMG_1797534795532.jpg%5D';"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Author Testimony -->
+        <div class="lg:col-span-7">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-400">Meet the Author</span>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ivory-50">
+            Martie van Niekerk
+          </h2>
+          <p class="mt-2 text-sm text-gold-300/90 font-medium">
+            Born in Marquard &bull; Raised in Welkom, South Africa
+          </p>
+
+          <div class="mt-6 space-y-4 text-ivory-200/85 text-sm sm:text-base leading-relaxed">
+            <p>
+              &ldquo;Hello, beautiful friend. I am simply a woman who discovered that God can turn even the deepest pain into a testimony of His faithfulness.&rdquo;
+            </p>
+            <p>
+              From childhood wounds and rejection to heartbreak, betrayal, church hurt, and surviving a devastating motor vehicle accident that nearly claimed her life,
+              Martie&rsquo;s story is a living witness to one unchanging truth: <strong class="text-gold-300">God kept me.</strong>
+            </p>
+            <p>
+              Today, her deepest prayer is that every woman who opens these pages will come just as she is—without pretending or hiding—and discover that she is deeply loved, precious in God&rsquo;s sight, and never forgotten.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book Launch / Community Photo (IMG-20261213-WA0002.jpg) -->
+      <div class="mt-20">
+        <div class="rounded-3xl overflow-hidden bg-espresso-800 border border-gold-500/25 shadow-2xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7">
+              <img
+                src="IMG-20261213-WA0002.jpg"
+                alt="God Kept Me book launch and community gathering"
+                class="w-full h-auto max-h-[520px] object-cover object-top"
+                onerror="this.onerror=null; this.src='https://placehold.co/900x600/1A1410/D4AF37?text=Book+Launch+%26+Community%0A%0A%5BIMG-20261213-WA0002.jpg%5D';"
+              />
+            </div>
+            <div class="lg:col-span-5 p-8 sm:p-10">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Community &amp; Celebration</span>
+              <h3 class="mt-2 font-serif text-2xl sm:text-3xl font-bold text-ivory-50">
+                Celebrating the Launch Together
+              </h3>
+              <p class="mt-4 text-sm sm:text-base text-ivory-200/80 leading-relaxed">
+                Moments from the <em>God Kept Me</em> launch celebration with friends, family, and fellow believers standing together in faith and gratitude for what God has done.
+              </p>
+              <p class="mt-4 font-display italic text-xl text-gold-300">
+                &ldquo;If He did it for me, He can do it for you.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================= HOW TO ORDER (R180) ======================= -->
+  <section id="order" class="bg-ivory-100 text-espresso-900 py-20 sm:py-24 lg:py-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-700">Ready to Begin?</span>
+        <h2 class="mt-3 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso-900">
+          Order Your Copy Today
+        </h2>
+        <p class="mt-4 text-espresso-600 text-sm sm:text-base">
+          Order a private copy directly from Martie via WhatsApp, or purchase online through your preferred global store.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+        <!-- Direct Private Copy Card (WhatsApp Calculator) -->
+        <div class="lg:col-span-7 bg-espresso-900 text-ivory-100 rounded-3xl p-8 sm:p-10 shadow-2xl border border-gold-500/40 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <span class="px-3.5 py-1 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 text-xs font-bold uppercase tracking-wider">
+                Direct Private Copy &bull; South Africa
+              </span>
+              <span class="font-serif text-3xl sm:text-4xl font-bold gold-gradient-text">R180</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50">Order Directly via WhatsApp</h3>
+            <p class="mt-2 text-sm text-ivory-200/80">
+              Message Martie directly on <strong class="text-ivory-50">+27 73 769 4676</strong> (073 769 4676) to arrange your private copy.
+            </p>
+
+            <!-- Quantity Selector & Total Calculator -->
+            <div class="mt-7 p-5 rounded-2xl bg-espresso-800 border border-gold-500/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Select Quantity</p>
+                <p class="text-xs text-ivory-200/70 mt-0.5">R180 per book</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="inline-flex items-center rounded-full bg-espresso-900 border border-gold-500/40">
+                  <button id="qty-minus" type="button" aria-label="Decrease quantity" class="w-10 h-10 flex items-center justify-center text-ivory-100 hover:text-gold-400 text-xl font-bold">&minus;</button>
+                  <span id="qty-value" class="w-10 text-center font-bold text-lg text-ivory-50">1</span>
+                  <button id="qty-plus" type="button" aria-label="Increase quantity" class="w-10 h-10 flex items-center justify-center text-ivory-100 hover:text-gold-400 text-xl font-bold">+</button>
+                </div>
+                <div class="text-right min-w-[90px]">
+                  <p class="text-[11px] uppercase tracking-wider text-ivory-200/60">Total</p>
+                  <p id="total-price" class="font-serif text-2xl font-bold text-gold-300">R180</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a
+              id="dynamic-wa-link"
+              href="https://wa.me/27737694676?text=Hi%20Martie%2C%20I%20would%20like%20to%20order%201%20private%20copy%20of%20'God%20Kept%20Me'%20(R180)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full gold-gradient-bg text-espresso-950 font-bold text-base shadow-lg hover:shadow-gold-glow hover:brightness-105 transition-all"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.37a9.88 9.88 0 0 1-1.51-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.91-9.9 9.91Z"/>
+              </svg>
+              Order on WhatsApp
+            </a>
+            <button
+              id="copy-phone-btn"
+              type="button"
+              class="px-6 py-4 rounded-full border border-gold-500/40 text-ivory-100 font-semibold text-sm hover:bg-espresso-800 transition-colors"
+            >
+              Copy Number
+            </button>
+          </div>
+          <p id="copy-feedback" class="mt-2.5 text-center sm:text-left text-xs text-gold-300 h-4"></p>
+        </div>
+
+        <!-- Online Retail Stores -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm flex items-center gap-4 hover:border-gold-500 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center shrink-0 font-serif font-bold text-xl">A</div>
+            <div>
+              <h4 class="font-serif text-xl font-bold text-espresso-900">Amazon</h4>
+              <p class="text-sm text-espresso-600">Available in paperback worldwide via Amazon.</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm flex items-center gap-4 hover:border-gold-500 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center shrink-0 font-serif font-bold text-xl">K</div>
+            <div>
+              <h4 class="font-serif text-xl font-bold text-espresso-900">Kindle</h4>
+              <p class="text-sm text-espresso-600">Digital eBook edition for instant reading on any device.</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-300 shadow-sm flex items-center gap-4 hover:border-gold-500 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center shrink-0 font-serif font-bold text-xl">B</div>
+            <div>
+              <h4 class="font-serif text-xl font-bold text-espresso-900">Beacon Store</h4>
+              <p class="text-sm text-espresso-600">Also stocked and available through the Beacon Store.</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-lavender-soft/60 border border-lavender-muted/30 text-center">
+            <p class="font-display italic text-lg text-espresso-900">
+              &ldquo;Your journey from brokenness to becoming begins here.&rdquo;
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="bg-espresso-950 text-ivory-200 border-t border-gold-500/20 py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="divider-ornament mb-6">
+        <svg class="w-4 h-4 text-gold-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 3v18M6 9h12" />
+        </svg>
+      </div>
+      <p class="font-display italic text-xl sm:text-2xl text-ivory-50 max-w-2xl mx-auto leading-relaxed">
+        &ldquo;The God who kept you yesterday is the same God who is holding you today, and He will faithfully keep you tomorrow.&rdquo;
+      </p>
+      <p class="mt-2 text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Psalm 121:8</p>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm text-ivory-200/75">
+        <a href="#about" class="hover:text-gold-400 transition-colors">About</a>
+        <a href="#journey" class="hover:text-gold-400 transition-colors">30-Day Journey</a>
+        <a href="#sneak-peek" class="hover:text-gold-400 transition-colors">Sneak Peek</a>
+        <a href="#author" class="hover:text-gold-400 transition-colors">The Author</a>
+        <a href="#order" class="hover:text-gold-400 transition-colors">Order (R180)</a>
+      </div>
+
+      <p class="mt-8 text-xs text-ivory-200/50">
+        Copyright &copy; 2026 Martie van Niekerk. All rights reserved. &bull; WhatsApp: +27 73 769 4676
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======================= FLOATING MOBILE WHATSAPP BUTTON ======================= -->
+  <a
+    href="https://wa.me/27737694676?text=Hi%20Martie%2C%20I%20would%20like%20to%20order%20a%20private%20copy%20of%20your%20book%20'God%20Kept%20Me'%20(R180)."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Order God Kept Me on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 md:hidden inline-flex items-center gap-2 px-4 py-3.5 rounded-full bg-[#25D366] text-white font-bold text-sm shadow-2xl hover:scale-105 transition-transform"
+  >
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.37a9.88 9.88 0 0 1-1.51-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.91-9.9 9.91Z"/>
+    </svg>
+    Order R180
+  </a>
+
+  <!-- ======================= JAVASCRIPT INTERACTIVITY ======================= -->
+  <script>
+    // 1. Mobile Navigation Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', isHidden);
+      iconClose.classList.toggle('hidden', !isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // 2. Inside the 30-Day Journey Tabs
+    const tabs = document.querySelectorAll('.journey-tab');
+    const panels = document.querySelectorAll('.journey-panel');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab');
+
+        tabs.forEach(t => {
+          t.classList.remove('bg-gold-500', 'text-espresso-950', 'shadow-md');
+          t.classList.add('bg-espresso-900', 'text-ivory-200', 'border', 'border-gold-500/30');
+        });
+        tab.classList.add('bg-gold-500', 'text-espresso-950', 'shadow-md');
+        tab.classList.remove('bg-espresso-900', 'text-ivory-200', 'border', 'border-gold-500/30');
+
+        panels.forEach(p => p.classList.add('hidden'));
+        document.getElementById(`tab-${target}`).classList.remove('hidden');
+      });
+    });
+
+    // 3. Private Day 1 Reflection (localStorage)
+    const journalInput = document.getElementById('private-journal');
+    const journalStatus = document.getElementById('journal-status');
+    const clearJournalBtn = document.getElementById('clear-journal-btn');
+    const STORAGE_KEY = 'god_kept_me_day1_reflection';
+
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        journalInput.value = saved;
+        journalStatus.textContent = 'Restored your private note from this device.';
+      }
+    } catch (e) {}
+
+    journalInput.addEventListener('input', () => {
+      try {
+        localStorage.setItem(STORAGE_KEY, journalInput.value);
+        journalStatus.textContent = journalInput.value.trim() ? 'Saved privately on your device.' : '';
+      } catch (e) {}
+    });
+
+    clearJournalBtn.addEventListener('click', () => {
+      journalInput.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      journalStatus.textContent = 'Note cleared.';
+      setTimeout(() => { journalStatus.textContent = ''; }, 2500);
+    });
+
+    // 4. Interactive 25 Powerful Declarations Flipper
+    const declarations = [
+      { text: "I am a daughter of God.", verse: "John 1:12" },
+      { text: "I am chosen.", verse: "Ephesians 1:4" },
+      { text: "I am loved.", verse: "Jeremiah 31:3" },
+      { text: "I am accepted.", verse: "Ephesians 1:6" },
+      { text: "I am redeemed.", verse: "Ephesians 1:7" },
+      { text: "I am forgiven.", verse: "Colossians 1:14" },
+      { text: "I am God's workmanship.", verse: "Ephesians 2:10" },
+      { text: "I am fearfully and wonderfully made.", verse: "Psalm 139:14" },
+      { text: "I am more than a conqueror.", verse: "Romans 8:37" },
+      { text: "I am never alone.", verse: "Hebrews 13:5" },
+      { text: "I am strong in the Lord.", verse: "Ephesians 6:10" },
+      { text: "I am protected by God.", verse: "Psalm 91" },
+      { text: "I am healed by His stripes.", verse: "Isaiah 53:5" },
+      { text: "I am a new creation.", verse: "2 Corinthians 5:17" },
+      { text: "I am victorious through Christ.", verse: "1 Corinthians 15:57" },
+      { text: "I am blessed.", verse: "Ephesians 1:3" },
+      { text: "I am called by name.", verse: "Isaiah 43:1" },
+      { text: "I belong to God.", verse: "1 Peter 2:9" },
+      { text: "I am valuable.", verse: "Matthew 10:31" },
+      { text: "I am treasured by God.", verse: "Deuteronomy 7:6" },
+      { text: "I am secure in Christ.", verse: "John 10:28" },
+      { text: "I am empowered by the Holy Spirit.", verse: "Acts 1:8" },
+      { text: "I am a light in this world.", verse: "Matthew 5:14" },
+      { text: "I am an overcomer.", verse: "Revelation 12:11" },
+      { text: "I have purpose.", verse: "Romans 8:28" }
+    ];
+
+    let declIndex = 0;
+    const declCard = document.getElementById('decl-card');
+    const declText = document.getElementById('decl-text');
+    const declVerse = document.getElementById('decl-verse');
+    const declCounter = document.getElementById('decl-counter');
+
+    function updateDeclaration(index) {
+      declCard.classList.add('fade-swap');
+      setTimeout(() => {
+        declText.textContent = `“${declarations[index].text}”`;
+        declVerse.textContent = declarations[index].verse;
+        declCounter.textContent = `${index + 1} / ${declarations.length}`;
+        declCard.classList.remove('fade-swap');
+      }, 180);
+    }
+
+    document.getElementById('decl-next').addEventListener('click', () => {
+      declIndex = (declIndex + 1) % declarations.length;
+      updateDeclaration(declIndex);
+    });
+
+    document.getElementById('decl-prev').addEventListener('click', () => {
+      declIndex = (declIndex - 1 + declarations.length) % declarations.length;
+      updateDeclaration(declIndex);
+    });
+
+    // 5. Dynamic Quantity & WhatsApp Order Link Calculator
+    const UNIT_PRICE = 180;
+    let quantity = 1;
+    const qtyValue = document.getElementById('qty-value');
+    const totalPrice = document.getElementById('total-price');
+    const waLink = document.getElementById('dynamic-wa-link');
+
+    function updateOrderUI() {
+      const total = quantity * UNIT_PRICE;
+      qtyValue.textContent = quantity;
+      totalPrice.textContent = `R${total}`;
+      const copyWord = quantity === 1 ? 'copy' : 'copies';
+      const message = `Hi Martie, I would like to order ${quantity} private ${copyWord} of your book 'God Kept Me' (Total: R${total}).`;
+      waLink.href = `https://wa.me/27737694676?text=${encodeURIComponent(message)}`;
+    }
+
+    document.getElementById('qty-plus').addEventListener('click', () => {
+      if (quantity < 50) { quantity++; updateOrderUI(); }
+    });
+    document.getElementById('qty-minus').addEventListener('click', () => {
+      if (quantity > 1) { quantity--; updateOrderUI(); }
+    });
+
+    // 6. Copy Phone Number (iFrame-safe using execCommand)
+    const copyBtn = document.getElementById('copy-phone-btn');
+    const copyFeedback = document.getElementById('copy-feedback');
+
+    copyBtn.addEventListener('click', () => {
+      const tempInput = document.createElement('input');
+      tempInput.value = '+27737694676';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        copyFeedback.textContent = 'Phone number +27 73 769 4676 copied!';
+      } catch (e) {
+        copyFeedback.textContent = 'Please copy manually: +27 73 769 4676';
+      }
+      document.body.removeChild(tempInput);
+      setTimeout(() => { copyFeedback.textContent = ''; }, 3000);
+    });
+  </script>
+</body>
+</html>
